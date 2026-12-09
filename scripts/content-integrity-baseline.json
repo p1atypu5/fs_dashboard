@@ -5482,6 +5482,24 @@
       "textLength": 6726,
       "wordCount": 1124
     },
+    "21159-ru.md": {
+      "file": "21159-ru.md",
+      "wordpressId": 21159,
+      "language": "ru",
+      "sourceUrl": "https://posledneeslovo.com/2026/12/09/panin-adrej-aleksandrovich/",
+      "textHash": "ba9350cff86c4de4b3c87eccee0745528a12e3d3605e3347ba46aa6eea9f6cf4",
+      "textLength": 5336,
+      "wordCount": 874
+    },
+    "21161-ru.md": {
+      "file": "21161-ru.md",
+      "wordpressId": 21161,
+      "language": "ru",
+      "sourceUrl": "https://posledneeslovo.com/2026/12/08/kislaya-larisa-evgenevna/",
+      "textHash": "d6e9244c488e40b7366526b4ea21cd8afd2727d70c081e3501e50827b3a9bbe4",
+      "textLength": 10638,
+      "wordCount": 1629
+    },
     "214-ru.md": {
       "file": "214-ru.md",
       "wordpressId": 214,
