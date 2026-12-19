@@ -5509,6 +5509,24 @@
       "textLength": 10640,
       "wordCount": 1629
     },
+    "21191-ru.md": {
+      "file": "21191-ru.md",
+      "wordpressId": 21191,
+      "language": "ru",
+      "sourceUrl": "https://posledneeslovo.com/2026/12/18/sokolov-aleksej-veniaminovich-2/",
+      "textHash": "9bf08568ebb8017c9b349edfbbe32191d67d7fa2781129e0624dba14dcd4a890",
+      "textLength": 9530,
+      "wordCount": 1361
+    },
+    "21201-ru.md": {
+      "file": "21201-ru.md",
+      "wordpressId": 21201,
+      "language": "ru",
+      "sourceUrl": "https://posledneeslovo.com/2026/12/18/skorobogatov-denis-dmitrievich/",
+      "textHash": "ce8ba0419bf49e1ce3c5ce2bc3de4afbb84c8efc13f2b609d86879f8c0c96347",
+      "textLength": 3284,
+      "wordCount": 550
+    },
     "214-ru.md": {
       "file": "214-ru.md",
       "wordpressId": 214,
