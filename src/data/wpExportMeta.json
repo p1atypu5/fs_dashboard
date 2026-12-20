@@ -1,7 +1,7 @@
 {
   "source": "https://posledneeslovo.com/wp-json/wp/v2/posts",
-  "fetchedAt": "2026-12-20T08:27:10.559Z",
+  "fetchedAt": "2026-12-20T09:31:46.568Z",
   "timeZone": "Europe/Istanbul",
-  "posts": 0,
+  "posts": 642,
   "output": "data/wp-export/posts.raw.json"
 }
