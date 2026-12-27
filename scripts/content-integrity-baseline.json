@@ -5527,6 +5527,33 @@
       "textLength": 3284,
       "wordCount": 550
     },
+    "21212-ru.md": {
+      "file": "21212-ru.md",
+      "wordpressId": 21212,
+      "language": "ru",
+      "sourceUrl": "https://posledneeslovo.com/2026/12/26/petrochenko-darya-vladimirovna/",
+      "textHash": "e9d6277739ea534d58d338028fcffe31522292f8a7e5df88432fb32205368093",
+      "textLength": 27874,
+      "wordCount": 4563
+    },
+    "21213-ru.md": {
+      "file": "21213-ru.md",
+      "wordpressId": 21213,
+      "language": "ru",
+      "sourceUrl": "https://posledneeslovo.com/2026/12/26/kuzin-mihail-pavlovich/",
+      "textHash": "cc5b08a323e39c0f65db9b75fdf3966982b0df033ccb2c087acac53b78d8f9f9",
+      "textLength": 1706,
+      "wordCount": 263
+    },
+    "21222-ru.md": {
+      "file": "21222-ru.md",
+      "wordpressId": 21222,
+      "language": "ru",
+      "sourceUrl": "https://posledneeslovo.com/2026/12/26/korol-liliana-sergeevna/",
+      "textHash": "7cd082e00d4f2b21408c4c8e61bb0de0345c879f1c22610a57a52e8d3739d625",
+      "textLength": 12688,
+      "wordCount": 1905
+    },
     "214-ru.md": {
       "file": "214-ru.md",
       "wordpressId": 214,
