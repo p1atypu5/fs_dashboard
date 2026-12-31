@@ -5554,6 +5554,24 @@
       "textLength": 12688,
       "wordCount": 1905
     },
+    "21238-ru.md": {
+      "file": "21238-ru.md",
+      "wordpressId": 21238,
+      "language": "ru",
+      "sourceUrl": "https://posledneeslovo.com/2026/12/30/gniteev-aleksandr-petrovich/",
+      "textHash": "a035e2ae491c11f7bd9d142e6e7efe6cf64a366d146b436510703afb1f5b1c7a",
+      "textLength": 1335,
+      "wordCount": 205
+    },
+    "21243-ru.md": {
+      "file": "21243-ru.md",
+      "wordpressId": 21243,
+      "language": "ru",
+      "sourceUrl": "https://posledneeslovo.com/2026/12/30/berezovskaya-darya-alekseevna/",
+      "textHash": "547fde5bd5b9134139d82185b5e18b2f30bfda6abdb91b7ae63ff3f98678dc0e",
+      "textLength": 1036,
+      "wordCount": 160
+    },
     "214-ru.md": {
       "file": "214-ru.md",
       "wordpressId": 214,
